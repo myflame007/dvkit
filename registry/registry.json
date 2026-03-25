@@ -1,0 +1,16 @@
+{
+  "version": "0.1.0",
+  "helpers": [
+    {
+      "name": "DataverseQueryHelper",
+      "description": "Wrapper for Dataverse queries – enforces ById / ByQuery / ByFetchXml / ByLinq patterns",
+      "file": "DataverseQueryHelper.cs",
+      "defaultNamespace": "DvKit.Helpers",
+      "category": "Query",
+      "dependencies": [],
+      "nuget": [
+        "Microsoft.CrmSdk.CoreAssemblies"
+      ]
+    }
+  ]
+}
